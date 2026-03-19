@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+data/cookies.json
+data/synced.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "title": "title",
+  "type": { "property": "type", "value": "Post" },
+  "status": { "property": "status", "value": "Published" },
+  "category": "category",
+  "tags": "tags",
+  "date": "date",
+  "slug": "slug",
+  "summary": "summary"
+}
